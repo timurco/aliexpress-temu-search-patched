@@ -1,0 +1,248 @@
+{
+   "aliexpressResults": {
+      "description": "تسمية لنتائج AliExpress",
+      "message": "نتائج AliExpress"
+   },
+   "apiKeyFetchError": {
+      "description": "رسالة خطأ عند جلب مفتاح API",
+      "message": "تعذر جلب مفتاح API. تحقق من اتصال الإنترنت وإعدادات Google Sheets"
+   },
+   "apiKeyFetched": {
+      "description": "رسالة نجاح جلب مفتاح API",
+      "message": "تم جلب مفتاح API بنجاح"
+   },
+   "apiKeyUpdateFailed": {
+      "description": "رسالة خطأ عند تحديث مفتاح API",
+      "message": "فشل تحديث مفتاح API"
+   },
+   "apiKeyUpdated": {
+      "description": "رسالة نجاح بعد تحديث مفتاح API",
+      "message": "تم تحديث مفتاح API بنجاح!"
+   },
+   "appDesc": {
+      "description": "وصف الإضافة",
+      "message": "ابحث عن المنتجات على AliExpress و Temu باستخدام الصور"
+   },
+   "appName": {
+      "description": "اسم الإضافة",
+      "message": "البحث عن المنتجات بالصور AliExpress و Temu"
+   },
+   "arabic": {
+      "description": "اسم اللغة العربية",
+      "message": "العربية"
+   },
+   "clearingApiKeyCache": {
+      "description": "رسالة تشير إلى مسح ذاكرة التخزين المؤقت لمفتاح API",
+      "message": "مسح ذاكرة التخزين المؤقت لمفتاح API"
+   },
+   "connectionError": {
+      "description": "رسالة خطأ اتصال API",
+      "message": "خطأ في الاتصال بـ Google Sheets API"
+   },
+   "contextMenuClicked": {
+      "description": "رسالة تشير إلى النقر على القائمة السياقية",
+      "message": "تم النقر على القائمة السياقية"
+   },
+   "contextMenuCreated": {
+      "description": "رسالة نجاح إنشاء القائمة السياقية",
+      "message": "تم إنشاء القائمة السياقية بنجاح"
+   },
+   "creatingContextMenu": {
+      "description": "رسالة تشير إلى إنشاء قائمة سياقية",
+      "message": "إنشاء عنصر قائمة سياقية"
+   },
+   "english": {
+      "description": "اسم اللغة الإنجليزية",
+      "message": "الإنجليزية"
+   },
+   "errorAccessingLocalStorage": {
+      "description": "رسالة خطأ عند الوصول إلى التخزين المحلي",
+      "message": "خطأ في الوصول إلى التخزين المحلي"
+   },
+   "errorCreatingContextMenu": {
+      "description": "رسالة خطأ عند إنشاء قائمة سياقية",
+      "message": "خطأ في إنشاء القائمة السياقية"
+   },
+   "errorFetchingAdditionalResults": {
+      "description": "رسالة خطأ عند جلب نتائج إضافية",
+      "message": "خطأ في جلب نتائج إضافية"
+   },
+   "errorFetchingApiKey": {
+      "description": "رسالة خطأ عند جلب مفتاح API",
+      "message": "خطأ في جلب مفتاح API"
+   },
+   "errorMessage": {
+      "description": "رسالة خطأ عامة",
+      "message": "حدث خطأ أثناء البحث. يرجى المحاولة مرة أخرى لاحقًا."
+   },
+   "exceptionCreatingContextMenu": {
+      "description": "رسالة استثناء عند إنشاء قائمة سياقية",
+      "message": "استثناء في إنشاء القائمة السياقية"
+   },
+   "extensionInstalled": {
+      "description": "رسالة تشير إلى تثبيت الإضافة",
+      "message": "تم تثبيت الإضافة"
+   },
+   "fetchingAdditionalResults": {
+      "description": "رسالة تشير إلى جلب نتائج إضافية",
+      "message": "جاري جلب نتائج إضافية"
+   },
+   "fetchingApiKey": {
+      "description": "رسالة تشير إلى استرداد مفتاح API",
+      "message": "جاري جلب مفتاح API من Google Sheets..."
+   },
+   "french": {
+      "description": "اسم اللغة الفرنسية",
+      "message": "الفرنسية"
+   },
+   "howToUse": {
+      "description": "عنوان تعليمات الاستخدام",
+      "message": "كيفية الاستخدام:"
+   },
+   "imageUrl": {
+      "description": "تسمية لرابط الصورة",
+      "message": "رابط الصورة"
+   },
+   "invalidResponseFormat": {
+      "description": "رسالة خطأ تنسيق استجابة غير صالح",
+      "message": "تنسيق استجابة غير صالح من Google Sheets API"
+   },
+   "languageSelector": {
+      "description": "تسمية محدد اللغة",
+      "message": "اللغة"
+   },
+   "loadingResults": {
+      "description": "رسالة تشير إلى تحميل النتائج",
+      "message": "جاري تحميل النتائج..."
+   },
+   "noAdditionalResults": {
+      "description": "رسالة تشير إلى عدم وجود نتائج إضافية",
+      "message": "لا توجد نتائج إضافية متاحة"
+   },
+   "noMatchesFound": {
+      "description": "رسالة تشير إلى عدم العثور على تطابقات",
+      "message": "لم يتم العثور على تطابقات بصرية"
+   },
+   "noResults": {
+      "description": "الرسالة المعروضة عندما لا يتم العثور على نتائج",
+      "message": "لم يتم العثور على منتجات تطابق هذه الصورة. يرجى تجربة صورة أخرى."
+   },
+   "poweredBy": {
+      "description": "رسالة التذييل التي تشير إلى التقنية المستخدمة",
+      "message": "مدعوم بواسطة Google Lens API عبر SerpAPI"
+   },
+   "refreshApiKey": {
+      "description": "نص الزر لتحديث مفتاح API",
+      "message": "تحديث مفتاح API"
+   },
+   "resultsPage": {
+      "description": "عنوان صفحة النتائج",
+      "message": "صفحة النتائج"
+   },
+   "russian": {
+      "description": "اسم اللغة الروسية",
+      "message": "الروسية"
+   },
+   "searchError": {
+      "description": "رسالة خطأ عند البحث",
+      "message": "حدث خطأ أثناء البحث"
+   },
+   "searchImageTitle": {
+      "description": "عنوان صورة البحث",
+      "message": "الصورة المستخدمة للبحث"
+   },
+   "searchProductsWithImages": {
+      "description": "العنوان الرئيسي للإضافة",
+      "message": "البحث عن المنتجات بالصور"
+   },
+   "searchResults": {
+      "description": "عنوان نتائج البحث",
+      "message": "نتائج البحث عن: \"$QUERY$\"",
+      "placeholders": {
+         "query": {
+            "content": "$1",
+            "example": "أحذية"
+         }
+      }
+   },
+   "searchTerm": {
+      "description": "مصطلح البحث الافتراضي",
+      "message": "منتجات مشابهة للصورة"
+   },
+   "searchWithImage": {
+      "description": "خيار القائمة السياقية",
+      "message": "البحث باستخدام هذه الصورة"
+   },
+   "searchingAliexpress": {
+      "description": "رسالة تشير إلى البحث في علي إكسبريس",
+      "message": "جاري البحث في علي إكسبريس"
+   },
+   "searchingOnAliExpress": {
+      "description": "رسالة تشير إلى البحث في علي إكسبريس",
+      "message": "جاري البحث في علي إكسبريس"
+   },
+   "searchingProducts": {
+      "description": "رسالة التحميل",
+      "message": "جاري البحث عن المنتجات..."
+   },
+   "searchingTemu": {
+      "description": "رسالة تشير إلى البحث في Temu",
+      "message": "جاري البحث في Temu"
+   },
+   "searchingWithKeyword": {
+      "description": "رسالة تشير إلى البحث باستخدام كلمة مفتاحية",
+      "message": "البحث باستخدام الكلمة المفتاحية"
+   },
+   "searchingWithUrl": {
+      "description": "رسالة تشير إلى البحث باستخدام الرابط",
+      "message": "البحث باستخدام الرابط"
+   },
+   "step1": {
+      "description": "الخطوة الأولى من الاستخدام",
+      "message": "ابحث عن صورة منتج تعجبك على أي موقع ويب"
+   },
+   "step2": {
+      "description": "الخطوة الثانية من الاستخدام",
+      "message": "انقر بزر الماوس الأيمن على الصورة"
+   },
+   "step3": {
+      "description": "الخطوة الثالثة من الاستخدام",
+      "message": "حدد \"البحث باستخدام هذه الصورة\" من القائمة"
+   },
+   "step4": {
+      "description": "الخطوة الرابعة من الاستخدام",
+      "message": "انتظر ظهور نتائج البحث"
+   },
+   "temuResults": {
+      "description": "تسمية لنتائج Temu",
+      "message": "نتائج Temu"
+   },
+   "updatingApiKey": {
+      "description": "رسالة عند تحديث مفتاح API",
+      "message": "جاري تحديث مفتاح API..."
+   },
+   "uploadNewImage": {
+      "description": "نص لتحميل صورة جديدة",
+      "message": "تحميل صورة جديدة"
+   },
+   "usingCachedApiKey": {
+      "description": "رسالة تشير إلى استخدام مفتاح API مخزن مؤقتًا",
+      "message": "استخدام مفتاح API المخزن مؤقتًا (لم تنته صلاحيته بعد)"
+   },
+   "usingGoogleLens": {
+      "description": "رسالة تشرح استخدام Google Lens للبحث",
+      "message": "نحن نستخدم Google Lens للعثور على منتجات مشابهة في علي إكسبريس. قد يستغرق هذا لحظات..."
+   },
+   "usingLocallyStoredApiKey": {
+      "description": "رسالة تشير إلى استخدام مفتاح API مخزن محليًا",
+      "message": "استخدام مفتاح API المخزن محليًا"
+   },
+   "viewPrice": {
+      "description": "نص الزر لعرض سعر المنتج",
+      "message": "عرض السعر"
+   },
+   "viewProduct": {
+      "description": "نص زر عرض المنتج",
+      "message": "عرض المنتج"
+   }
+}

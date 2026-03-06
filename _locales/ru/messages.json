@@ -1,0 +1,236 @@
+{
+   "aliexpressResults": {
+      "description": "Метка для результатов AliExpress",
+      "message": "Результаты AliExpress"
+   },
+   "apiKeyFetchError": {
+      "description": "Сообщение об ошибке при получении API-ключа",
+      "message": "Не удалось получить API-ключ. Проверьте подключение к Интернету и настройки Google Sheets"
+   },
+   "apiKeyFetched": {
+      "description": "Сообщение об успешном получении API-ключа",
+      "message": "API-ключ успешно получен"
+   },
+   "apiKeyUpdateFailed": {
+      "description": "Сообщение об ошибке при обновлении API-ключа",
+      "message": "Не удалось обновить API-ключ"
+   },
+   "apiKeyUpdated": {
+      "description": "Сообщение об успешном обновлении API-ключа",
+      "message": "API-ключ успешно обновлен!"
+   },
+   "appDesc": {
+      "description": "Описание расширения",
+      "message": "Поиск товаров на AliExpress и Temu с помощью изображений через Google Lens"
+   },
+   "appName": {
+      "description": "Название расширения",
+      "message": "AliExpress и поиск фотографий Temu - Поиск товаров по изображениям"
+   },
+   "arabic": {
+      "description": "Название арабского языка",
+      "message": "Арабский"
+   },
+   "clearingApiKeyCache": {
+      "description": "Сообщение, указывающее на очистку кэша API-ключа",
+      "message": "Очистка кэша API-ключа"
+   },
+   "connectionError": {
+      "description": "Сообщение об ошибке подключения к API",
+      "message": "Ошибка подключения к Google Sheets API"
+   },
+   "contextMenuClicked": {
+      "description": "Сообщение, указывающее на нажатие контекстного меню",
+      "message": "Контекстное меню нажато"
+   },
+   "contextMenuCreated": {
+      "description": "Сообщение об успешном создании контекстного меню",
+      "message": "Контекстное меню успешно создано"
+   },
+   "creatingContextMenu": {
+      "description": "Сообщение, указывающее на создание контекстного меню",
+      "message": "Создание элемента контекстного меню"
+   },
+   "english": {
+      "description": "Название английского языка",
+      "message": "Английский"
+   },
+   "error": {
+      "description": "Общая метка для ошибок",
+      "message": "Ошибка"
+   },
+   "errorAccessingLocalStorage": {
+      "description": "Сообщение об ошибке при доступе к локальному хранилищу",
+      "message": "Ошибка доступа к локальному хранилищу"
+   },
+   "errorCreatingContextMenu": {
+      "description": "Сообщение об ошибке при создании контекстного меню",
+      "message": "Ошибка создания контекстного меню"
+   },
+   "errorFetchingAdditionalResults": {
+      "description": "Сообщение об ошибке при получении дополнительных результатов",
+      "message": "Ошибка при получении дополнительных результатов"
+   },
+   "errorFetchingApiKey": {
+      "description": "Сообщение об ошибке при получении API-ключа",
+      "message": "Ошибка при получении API-ключа"
+   },
+   "errorMessage": {
+      "description": "Общее сообщение об ошибке",
+      "message": "Произошла ошибка при поиске. Пожалуйста, повторите попытку позже."
+   },
+   "exceptionCreatingContextMenu": {
+      "description": "Сообщение об исключении при создании контекстного меню",
+      "message": "Исключение при создании контекстного меню"
+   },
+   "extensionInstalled": {
+      "description": "Сообщение, указывающее на установку расширения",
+      "message": "Расширение установлено"
+   },
+   "fetchingAdditionalResults": {
+      "description": "Сообщение, указывающее на получение дополнительных результатов",
+      "message": "Получение дополнительной страницы результатов"
+   },
+   "fetchingApiKey": {
+      "description": "Сообщение, указывающее на получение API-ключа",
+      "message": "Получение API-ключа из Google Sheets..."
+   },
+   "foundResults": {
+      "description": "Сообщение, указывающее на количество найденных результатов",
+      "message": "Найдены результаты"
+   },
+   "french": {
+      "description": "Название французского языка",
+      "message": "Французский"
+   },
+   "howToUse": {
+      "description": "Заголовок инструкций по использованию",
+      "message": "Как использовать:"
+   },
+   "imageUrl": {
+      "description": "Метка для URL изображения",
+      "message": "URL изображения"
+   },
+   "invalidResponseFormat": {
+      "description": "Сообщение об ошибке недопустимого формата ответа",
+      "message": "Недопустимый формат ответа от Google Sheets API"
+   },
+   "languageSelector": {
+      "description": "Метка для селектора языка",
+      "message": "Язык"
+   },
+   "noMatchesFound": {
+      "description": "Сообщение, указывающее на отсутствие найденных совпадений",
+      "message": "Визуальных совпадений не найдено"
+   },
+   "noResults": {
+      "description": "Сообщение, отображаемое при отсутствии результатов",
+      "message": "Не найдено товаров, соответствующих этому изображению. Пожалуйста, попробуйте другое изображение."
+   },
+   "poweredBy": {
+      "description": "Сообщение в нижнем колонтитуле, указывающее на используемую технологию",
+      "message": "Работает на основе Google Lens API через SerpAPI"
+   },
+   "refreshApiKey": {
+      "description": "Текст кнопки для обновления API-ключа",
+      "message": "Обновить API-ключ"
+   },
+   "russian": {
+      "description": "Название русского языка",
+      "message": "Русский"
+   },
+   "searchError": {
+      "description": "Общее сообщение об ошибке поиска",
+      "message": "Произошла ошибка во время поиска"
+   },
+   "searchImageTitle": {
+      "description": "Заголовок изображения поиска",
+      "message": "Изображение, используемое для поиска"
+   },
+   "searchProductsWithImages": {
+      "description": "Основной заголовок расширения",
+      "message": "Поиск товаров по изображениям"
+   },
+   "searchResults": {
+      "description": "Заголовок результатов поиска",
+      "message": "Результаты поиска для: \"$QUERY$\"",
+      "placeholders": {
+         "query": {
+            "content": "$1",
+            "example": "обувь"
+         }
+      }
+   },
+   "searchTerm": {
+      "description": "Термин поиска по умолчанию",
+      "message": "Товары, похожие на изображение"
+   },
+   "searchWithImage": {
+      "description": "Опция контекстного меню",
+      "message": "Искать с помощью этого изображения"
+   },
+   "searchingAliexpress": {
+      "description": "Сообщение, указывающее на поиск на AliExpress",
+      "message": "Поиск на AliExpress с URL"
+   },
+   "searchingProducts": {
+      "description": "Сообщение о загрузке",
+      "message": "Поиск товаров..."
+   },
+   "searchingTemu": {
+      "description": "Сообщение, указывающее на поиск на Temu",
+      "message": "Поиск на Temu с URL"
+   },
+   "searchingWithKeyword": {
+      "description": "Сообщение, указывающее на поиск по ключевому слову",
+      "message": "Поиск по ключевому слову"
+   },
+   "searchingWithUrl": {
+      "description": "Сообщение, указывающее на поиск с URL",
+      "message": "Поиск с URL"
+   },
+   "step1": {
+      "description": "Первый шаг использования",
+      "message": "Найдите изображение товара, который вам нравится, на любом веб-сайте"
+   },
+   "step2": {
+      "description": "Второй шаг использования",
+      "message": "Щелкните правой кнопкой мыши по изображению"
+   },
+   "step3": {
+      "description": "Третий шаг использования",
+      "message": "Выберите \"Искать с помощью этого изображения\" из меню"
+   },
+   "step4": {
+      "description": "Четвертый шаг использования",
+      "message": "Дождитесь появления результатов поиска"
+   },
+   "temuResults": {
+      "description": "Метка для результатов Temu",
+      "message": "Результаты Temu"
+   },
+   "updatingApiKey": {
+      "description": "Сообщение при обновлении API-ключа",
+      "message": "Обновление API-ключа..."
+   },
+   "uploadNewImage": {
+      "description": "Текст для загрузки нового изображения",
+      "message": "Загрузить новое изображение"
+   },
+   "usingCachedApiKey": {
+      "description": "Сообщение, указывающее на использование кэшированного API-ключа",
+      "message": "Использование кэшированного API-ключа (срок действия не истек)"
+   },
+   "usingLocallyStoredApiKey": {
+      "description": "Сообщение, указывающее на использование локально сохраненного API-ключа",
+      "message": "Использование локально сохраненного API-ключа"
+   },
+   "viewPrice": {
+      "description": "Текст кнопки для просмотра цены товара",
+      "message": "Посмотреть цену"
+   },
+   "viewProduct": {
+      "description": "Текст кнопки для просмотра товара",
+      "message": "Просмотр товара"
+   }
+}

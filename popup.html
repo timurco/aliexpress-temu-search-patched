@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="appName"></title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 300px;
+      padding: 15px;
+      color: #333;
+    }
+    
+    h1 {
+      color: #ff4747;
+      font-size: 18px;
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+    
+    .instructions {
+      background-color: #f5f5f5;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+    
+    .instructions ol {
+      margin: 10px 0;
+    }
+    
+    .instructions li {
+      margin-bottom: 5px;
+    }
+    
+    .footer {
+      font-size: 12px;
+      color: #666;
+      text-align: center;
+      margin-top: 15px;
+      border-top: 1px solid #eee;
+      padding-top: 10px;
+    }
+    
+    .button {
+      background-color: #ff4747;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      display: block;
+      margin: 10px auto;
+      text-align: center;
+    }
+    
+    .button:hover {
+      background-color: #e03e3e;
+    }
+    
+    #status {
+      font-size: 12px;
+      color: #4CAF50;
+      text-align: center;
+      margin-top: 5px;
+      height: 15px;
+    }
+    
+    .language-selector {
+      margin-top: 15px;
+      text-align: center;
+    }
+    
+    .language-selector select {
+      padding: 5px;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+    }
+    
+    /* RTL specific styles */
+    html[dir="rtl"] .instructions ol {
+      padding-right: 25px;
+      padding-left: 0;
+    }
+    
+    html[dir="ltr"] .instructions ol {
+      padding-left: 25px;
+      padding-right: 0;
+    }
+    
+    /* Language specific styles */
+    html.rtl {
+      direction: rtl;
+    }
+    
+    html.ltr {
+      direction: ltr;
+    }
+    
+    /* Specific language styles */
+    body.lang-ar {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body.lang-ru {
+      font-family: 'Arial', sans-serif;
+    }
+    
+    /* Responsive adjustments for different languages */
+    @media (max-width: 320px) {
+      body.lang-ar h1, body.lang-ru h1 {
+        font-size: 16px;
+      }
+      
+      body.lang-ar .instructions, body.lang-ru .instructions {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="appName"></h1>
+  
+  <div class="instructions">
+    <strong data-i18n="howToUse"></strong>
+    <ol>
+      <li data-i18n="step1"></li>
+      <li data-i18n="step2"></li>
+      <li data-i18n="step3"></li>
+      <li data-i18n="step4"></li>
+    </ol>
+  </div>
+  
+  <button id="refreshApiKey" class="button" data-i18n="refreshApiKey" data-i18n-attrs="title:refreshApiKeyTooltip"></button>
+  <div id="status"></div>
+  
+  <div class="language-selector">
+    <label for="language-selector" data-i18n="languageSelector"></label>
+    <select id="language-selector">
+      <option value="fr" data-i18n="french"></option>
+      <option value="en" data-i18n="english"></option>
+      <option value="ar" data-i18n="arabic"></option>
+      <option value="ru" data-i18n="russian"></option>
+    </select>
+  </div>
+  
+  <!-- Removed the footer with "Powered by Google Lens API via SerpAPI" text -->
+  
+  <script src="js/i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

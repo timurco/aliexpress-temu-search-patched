@@ -1,0 +1,236 @@
+{
+   "aliexpressResults": {
+      "description": "Label for AliExpress results",
+      "message": "AliExpress Results"
+   },
+   "apiKeyFetchError": {
+      "description": "Error message when fetching API key",
+      "message": "Unable to fetch API key. Check your internet connection and Google Sheets settings"
+   },
+   "apiKeyFetched": {
+      "description": "API key fetch success message",
+      "message": "API key successfully fetched"
+   },
+   "apiKeyUpdateFailed": {
+      "description": "Error message when updating API key",
+      "message": "Failed to update API key"
+   },
+   "apiKeyUpdated": {
+      "description": "Success message after updating API key",
+      "message": "API key updated successfully!"
+   },
+   "appDesc": {
+      "description": "The description of the extension",
+      "message": "Search for products on AliExpress and Temu using images"
+   },
+   "appName": {
+      "description": "The name of the extension",
+      "message": "AliExpress and Temu search by image"
+   },
+   "arabic": {
+      "description": "Name of Arabic language",
+      "message": "Arabic"
+   },
+   "clearingApiKeyCache": {
+      "description": "Message indicating API key cache clearing",
+      "message": "Clearing API key cache"
+   },
+   "connectionError": {
+      "description": "API connection error message",
+      "message": "Connection error to Google Sheets API"
+   },
+   "contextMenuClicked": {
+      "description": "Message indicating context menu click",
+      "message": "Context menu clicked"
+   },
+   "contextMenuCreated": {
+      "description": "Context menu creation success message",
+      "message": "Context menu created successfully"
+   },
+   "creatingContextMenu": {
+      "description": "Message indicating context menu creation",
+      "message": "Creating context menu item"
+   },
+   "english": {
+      "description": "Name of English language",
+      "message": "English"
+   },
+   "error": {
+      "description": "General label for errors",
+      "message": "Error"
+   },
+   "errorAccessingLocalStorage": {
+      "description": "Error message when accessing local storage",
+      "message": "Error accessing local storage"
+   },
+   "errorCreatingContextMenu": {
+      "description": "Error message when creating context menu",
+      "message": "Error creating context menu"
+   },
+   "errorFetchingAdditionalResults": {
+      "description": "Error message when fetching additional results",
+      "message": "Error fetching additional results"
+   },
+   "errorFetchingApiKey": {
+      "description": "Error message when fetching API key",
+      "message": "Error fetching API key"
+   },
+   "errorMessage": {
+      "description": "General error message",
+      "message": "An error occurred while searching. Please try again later."
+   },
+   "exceptionCreatingContextMenu": {
+      "description": "Exception message when creating context menu",
+      "message": "Exception creating context menu"
+   },
+   "extensionInstalled": {
+      "description": "Message indicating extension installation",
+      "message": "Extension installed"
+   },
+   "fetchingAdditionalResults": {
+      "description": "Message indicating fetching additional results",
+      "message": "Fetching additional results page"
+   },
+   "fetchingApiKey": {
+      "description": "Message indicating API key retrieval",
+      "message": "Fetching API key from Google Sheets..."
+   },
+   "foundResults": {
+      "description": "Message indicating number of results found",
+      "message": "Results found"
+   },
+   "french": {
+      "description": "Name of French language",
+      "message": "French"
+   },
+   "howToUse": {
+      "description": "Title for usage instructions",
+      "message": "How to use:"
+   },
+   "imageUrl": {
+      "description": "Label for image URL",
+      "message": "Image URL"
+   },
+   "invalidResponseFormat": {
+      "description": "Invalid response format error message",
+      "message": "Invalid response format from Google Sheets API"
+   },
+   "languageSelector": {
+      "description": "Label for language selector",
+      "message": "Language"
+   },
+   "noMatchesFound": {
+      "description": "Message indicating no matches found",
+      "message": "No visual matches found"
+   },
+   "noResults": {
+      "description": "Message displayed when no results are found",
+      "message": "No products matching this image were found. Please try another image."
+   },
+   "poweredBy": {
+      "description": "Footer message indicating the technology used",
+      "message": "Powered by Google Lens API via SerpAPI"
+   },
+   "refreshApiKey": {
+      "description": "Button text to refresh API key",
+      "message": "Refresh API Key"
+   },
+   "russian": {
+      "description": "Name of Russian language",
+      "message": "Russian"
+   },
+   "searchError": {
+      "description": "General search error message",
+      "message": "An error occurred during search"
+   },
+   "searchImageTitle": {
+      "description": "Title for the search image",
+      "message": "Image used for search"
+   },
+   "searchProductsWithImages": {
+      "description": "Main title of the extension",
+      "message": "Search Products with Images"
+   },
+   "searchResults": {
+      "description": "Search results title",
+      "message": "Search results for: \"$QUERY$\"",
+      "placeholders": {
+         "query": {
+            "content": "$1",
+            "example": "shoes"
+         }
+      }
+   },
+   "searchTerm": {
+      "description": "Default search term",
+      "message": "Products similar to image"
+   },
+   "searchWithImage": {
+      "description": "Context menu option",
+      "message": "Search with this image"
+   },
+   "searchingAliexpress": {
+      "description": "Message indicating search on AliExpress",
+      "message": "Searching AliExpress with URL"
+   },
+   "searchingProducts": {
+      "description": "Loading message",
+      "message": "Searching for products..."
+   },
+   "searchingTemu": {
+      "description": "Message indicating search on Temu",
+      "message": "Searching Temu with URL"
+   },
+   "searchingWithKeyword": {
+      "description": "Message indicating search with keyword",
+      "message": "Searching with keyword"
+   },
+   "searchingWithUrl": {
+      "description": "Message indicating search with URL",
+      "message": "Searching with URL"
+   },
+   "step1": {
+      "description": "First step of usage",
+      "message": "Find a product image you like on any website"
+   },
+   "step2": {
+      "description": "Second step of usage",
+      "message": "Right-click on the image"
+   },
+   "step3": {
+      "description": "Third step of usage",
+      "message": "Select \"Search with this image\" from the menu"
+   },
+   "step4": {
+      "description": "Fourth step of usage",
+      "message": "Wait for the search results to appear"
+   },
+   "temuResults": {
+      "description": "Label for Temu results",
+      "message": "Temu Results"
+   },
+   "updatingApiKey": {
+      "description": "Message when updating API key",
+      "message": "Updating API key..."
+   },
+   "uploadNewImage": {
+      "description": "Text for uploading a new image",
+      "message": "Upload new image"
+   },
+   "usingCachedApiKey": {
+      "description": "Message indicating the use of a cached API key",
+      "message": "Using cached API key (not yet expired)"
+   },
+   "usingLocallyStoredApiKey": {
+      "description": "Message indicating the use of a locally stored API key",
+      "message": "Using locally stored API key"
+   },
+   "viewPrice": {
+      "description": "Button text to view product price",
+      "message": "View Price"
+   },
+   "viewProduct": {
+      "description": "Button text to view the product",
+      "message": "View Product"
+   }
+}

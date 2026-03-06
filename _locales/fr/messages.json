@@ -1,0 +1,236 @@
+{
+   "aliexpressResults": {
+      "description": "Étiquette pour les résultats AliExpress",
+      "message": "Résultats AliExpress"
+   },
+   "apiKeyFetchError": {
+      "description": "Message d'erreur lors de la récupération de la clé API",
+      "message": "Impossible de récupérer la clé API. Vérifiez votre connexion Internet et les paramètres de Google Sheets"
+   },
+   "apiKeyFetched": {
+      "description": "Message de succès de récupération de la clé API",
+      "message": "Clé API récupérée avec succès"
+   },
+   "apiKeyUpdateFailed": {
+      "description": "Message d'erreur lors de la mise à jour de la clé API",
+      "message": "Échec de la mise à jour de la clé API"
+   },
+   "apiKeyUpdated": {
+      "description": "Message de succès après la mise à jour de la clé API",
+      "message": "Clé API mise à jour avec succès!"
+   },
+   "appDesc": {
+      "description": "La description de l'extension",
+      "message": "Recherchez des produits sur AliExpress et Temu en utilisant des images via Google Lens"
+   },
+   "appName": {
+      "description": "Le nom de l'extension",
+      "message": "AliExpress et Temu photo search"
+   },
+   "arabic": {
+      "description": "Nom de la langue arabe",
+      "message": "Arabe"
+   },
+   "clearingApiKeyCache": {
+      "description": "Message indiquant l'effacement du cache de la clé API",
+      "message": "Effacement du cache de la clé API"
+   },
+   "connectionError": {
+      "description": "Message d'erreur de connexion à l'API",
+      "message": "Erreur de connexion à Google Sheets API"
+   },
+   "contextMenuClicked": {
+      "description": "Message indiquant le clic sur le menu contextuel",
+      "message": "Menu contextuel cliqué"
+   },
+   "contextMenuCreated": {
+      "description": "Message de succès de création du menu contextuel",
+      "message": "Menu contextuel créé avec succès"
+   },
+   "creatingContextMenu": {
+      "description": "Message indiquant la création du menu contextuel",
+      "message": "Création de l'élément de menu contextuel"
+   },
+   "english": {
+      "description": "Nom de la langue anglaise",
+      "message": "Anglais"
+   },
+   "error": {
+      "description": "Étiquette générale pour les erreurs",
+      "message": "Erreur"
+   },
+   "errorAccessingLocalStorage": {
+      "description": "Message d'erreur lors de l'accès au stockage local",
+      "message": "Erreur lors de l'accès au stockage local"
+   },
+   "errorCreatingContextMenu": {
+      "description": "Message d'erreur lors de la création du menu contextuel",
+      "message": "Erreur lors de la création du menu contextuel"
+   },
+   "errorFetchingAdditionalResults": {
+      "description": "Message d'erreur lors de la récupération de résultats supplémentaires",
+      "message": "Erreur lors de la récupération de résultats supplémentaires"
+   },
+   "errorFetchingApiKey": {
+      "description": "Message d'erreur lors de la récupération de la clé API",
+      "message": "Erreur lors de la récupération de la clé API"
+   },
+   "errorMessage": {
+      "description": "Message d'erreur général",
+      "message": "Une erreur s'est produite lors de la recherche. Veuillez réessayer plus tard."
+   },
+   "exceptionCreatingContextMenu": {
+      "description": "Message d'exception lors de la création du menu contextuel",
+      "message": "Exception lors de la création du menu contextuel"
+   },
+   "extensionInstalled": {
+      "description": "Message indiquant l'installation de l'extension",
+      "message": "Extension installée"
+   },
+   "fetchingAdditionalResults": {
+      "description": "Message indiquant la récupération de résultats supplémentaires",
+      "message": "Récupération de résultats supplémentaires page"
+   },
+   "fetchingApiKey": {
+      "description": "Message indiquant la récupération de la clé API",
+      "message": "Récupération de la clé API depuis Google Sheets..."
+   },
+   "foundResults": {
+      "description": "Message indiquant le nombre de résultats trouvés",
+      "message": "Résultats trouvés"
+   },
+   "french": {
+      "description": "Nom de la langue française",
+      "message": "Français"
+   },
+   "howToUse": {
+      "description": "Titre des instructions d'utilisation",
+      "message": "Comment utiliser:"
+   },
+   "imageUrl": {
+      "description": "Étiquette pour l'URL de l'image",
+      "message": "URL de l'image"
+   },
+   "invalidResponseFormat": {
+      "description": "Message d'erreur de format de réponse invalide",
+      "message": "Format de réponse invalide de Google Sheets API"
+   },
+   "languageSelector": {
+      "description": "Étiquette pour le sélecteur de langue",
+      "message": "Langue"
+   },
+   "noMatchesFound": {
+      "description": "Message indiquant qu'aucune correspondance n'a été trouvée",
+      "message": "Aucune correspondance visuelle trouvée"
+   },
+   "noResults": {
+      "description": "Message affiché quand aucun résultat n'est trouvé",
+      "message": "Aucun produit correspondant à cette image n'a été trouvé. Veuillez essayer une autre image."
+   },
+   "poweredBy": {
+      "description": "Message de pied de page indiquant la technologie utilisée",
+      "message": "Propulsé par Google Lens API via SerpAPI"
+   },
+   "refreshApiKey": {
+      "description": "Texte du bouton pour actualiser la clé API",
+      "message": "Actualiser la clé API"
+   },
+   "russian": {
+      "description": "Nom de la langue russe",
+      "message": "Russe"
+   },
+   "searchError": {
+      "description": "Message d'erreur général pendant la recherche",
+      "message": "Une erreur s'est produite pendant la recherche"
+   },
+   "searchImageTitle": {
+      "description": "Titre de l'image de recherche",
+      "message": "Image utilisée pour la recherche"
+   },
+   "searchProductsWithImages": {
+      "description": "Titre principal de l'extension",
+      "message": "Recherche de Produits par Images"
+   },
+   "searchResults": {
+      "description": "Titre des résultats de recherche",
+      "message": "Résultats de recherche pour: \"$QUERY$\"",
+      "placeholders": {
+         "query": {
+            "content": "$1",
+            "example": "chaussures"
+         }
+      }
+   },
+   "searchTerm": {
+      "description": "Terme de recherche par défaut",
+      "message": "Produits similaires à l'image"
+   },
+   "searchWithImage": {
+      "description": "Option du menu contextuel",
+      "message": "Rechercher avec cette image"
+   },
+   "searchingAliexpress": {
+      "description": "Message indiquant la recherche sur AliExpress",
+      "message": "Recherche sur AliExpress avec l'URL"
+   },
+   "searchingProducts": {
+      "description": "Message de chargement",
+      "message": "Recherche de produits..."
+   },
+   "searchingTemu": {
+      "description": "Message indiquant la recherche sur Temu",
+      "message": "Recherche sur Temu avec l'URL"
+   },
+   "searchingWithKeyword": {
+      "description": "Message indiquant la recherche avec un mot-clé",
+      "message": "Recherche avec le mot-clé"
+   },
+   "searchingWithUrl": {
+      "description": "Message indiquant la recherche avec l'URL",
+      "message": "Recherche avec l'URL"
+   },
+   "step1": {
+      "description": "Première étape d'utilisation",
+      "message": "Trouvez une image de produit que vous aimez sur n'importe quel site web"
+   },
+   "step2": {
+      "description": "Deuxième étape d'utilisation",
+      "message": "Cliquez avec le bouton droit sur l'image"
+   },
+   "step3": {
+      "description": "Troisième étape d'utilisation",
+      "message": "Sélectionnez \"Rechercher avec cette image\" dans le menu"
+   },
+   "step4": {
+      "description": "Quatrième étape d'utilisation",
+      "message": "Attendez que les résultats de recherche apparaissent"
+   },
+   "temuResults": {
+      "description": "Étiquette pour les résultats Temu",
+      "message": "Résultats Temu"
+   },
+   "updatingApiKey": {
+      "description": "Message lors de la mise à jour de la clé API",
+      "message": "Mise à jour de la clé API..."
+   },
+   "uploadNewImage": {
+      "description": "Texte pour télécharger une nouvelle image",
+      "message": "Télécharger une nouvelle image"
+   },
+   "usingCachedApiKey": {
+      "description": "Message indiquant l'utilisation d'une clé API en cache",
+      "message": "Utilisation de la clé API en cache (pas encore expirée)"
+   },
+   "usingLocallyStoredApiKey": {
+      "description": "Message indiquant l'utilisation d'une clé API stockée localement",
+      "message": "Utilisation de la clé API stockée localement"
+   },
+   "viewPrice": {
+      "description": "Texte du bouton pour voir le prix du produit",
+      "message": "Voir le prix"
+   },
+   "viewProduct": {
+      "description": "Texte du bouton pour voir le produit",
+      "message": "Voir le produit"
+   }
+}

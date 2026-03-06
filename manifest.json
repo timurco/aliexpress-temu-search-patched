@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "images/icon128.png",
+         "16": "images/icon128.png",
+         "48": "images/icon128.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "https://*.google.com/*", "https://*.aliexpress.com/*", "https://*.temu.com/*" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "fr",
+   "description": "__MSG_appDesc__",
+   "host_permissions": [ "https://serpapi.com/search*", "https://script.google.com/macros/s/AKfycbwhLyh4c55n-DPMPFNKpmAvQ6aqgeNP2cHbQjt1w83I2bv-pCSpxxOS1FTzz9q9kRQ/exec", "https://*.aliexpress.com/item/*", "https://*.temu.com/*" ],
+   "icons": {
+      "128": "images/icon128.png",
+      "16": "images/icon128.png",
+      "48": "images/icon128.png"
+   },
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "contextMenus", "storage", "activeTab" ],
+   "version": "1.0.1"
+}
